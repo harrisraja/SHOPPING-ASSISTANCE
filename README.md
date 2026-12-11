@@ -6,9 +6,7 @@ I made this project to learn how to build an AI agent with LangGraph that uses l
 
 ## Try it
 
-Live demo: YOUR_STREAMLIT_APP_LINK
-
-The live demo is coming soon.
+Live demo: https://shopping-assistant-production-1277317d.up.railway.app/
 
 ## Screenshot
 
