@@ -1,8 +1,9 @@
 langchain
-langchain-openai
+langchain-groq
 langchain-core
 langchain-tavily
 langgraph
 streamlit
 python-dotenv
 pydantic
+
