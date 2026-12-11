@@ -10,8 +10,8 @@ Live demo: https://shopping-assistant-production-1277317d.up.railway.app/
 
 ## Screenshot
 
-![AI Shopping Assistant](<img width="2556" height="1055" alt="image" src="https://github.com/user-attachments/assets/6e1c4915-40c9-4d0d-ba8f-ba32253d5734" />
-)
+<img width="2556" height="1055" alt="image" src="https://github.com/user-attachments/assets/cce728e6-a144-4727-a536-a4672cfbd95f" />
+
 
 ## What it can do
 
